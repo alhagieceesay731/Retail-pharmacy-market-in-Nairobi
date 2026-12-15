@@ -1,2 +1,5 @@
 # Retail-pharmacy-market-in-Nairobi
 Weekly price pipeline for six Nairobi online pharmacies, with a matching model that links listings to Kenya's medicines register and an analysis of how much more branded medicines cost than identical generics.
+This project collects medicine prices every week from six online pharmacies in Nairobi and stores them in a SQLite database. Each product is matched to a comparable group (same active ingredient, form and strength) and to the national medicines register, using a gradient-boosting model checked against 500 hand-labelled listings. Using four weeks of data (November to December 2026), we find that an originator brand costs about 380% more than a plain generic sold on the same website in the same week, and that a cheaper equivalent is often not in stock next to it.
+
+Built with Python (requests, BeautifulSoup, Playwright, pandas, scikit-learn, statsmodels) as an HSE student project for The Centre for Spatial and Market Studies, by Alhagie Abdou Ceesay and Jonas Mendy. It replicates the price side of Bronnenberg et al. (2015), "Do Pharmacists Buy Bayer?"
