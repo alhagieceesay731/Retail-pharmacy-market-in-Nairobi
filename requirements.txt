@@ -1,0 +1,4 @@
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+playwright>=1.40,<2     # after installing: python -m playwright install chromium
+pytest>=7.4             # only for the tests

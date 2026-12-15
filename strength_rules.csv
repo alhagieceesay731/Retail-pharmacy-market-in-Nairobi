@@ -1,0 +1,12 @@
+basket_id,pattern,form,strength,note
+G01,"\bpanadol\b(?!.*(extra|period|cold|flu|night|baby|infant|child|elixir|syrup|susp|5-12|6\+|7\+)).*(advance|actifast|optizorb|compack|\btabs?\b|tablets?|caplets?|soluble)",tablet,500mg,PROPOSED - Panadol tablets/caplets are paracetamol 500 mg; confirm
+G01,"\bpanadol\b.*(baby|infant)",oral_liquid,120mg/5ml,PROPOSED - Panadol Baby & Infant suspension 120 mg/5 ml; confirm
+G01,"\bpanadol\b.*(elixir|child|5-12|6\+)",oral_liquid,250mg/5ml,PROPOSED - Panadol 5-12 years / 6+ 250 mg/5 ml; confirm
+G01,"\bcalpol\b.*(infant|paed|baby)",oral_liquid,120mg/5ml,PROPOSED - Calpol Infant 120 mg/5 ml; confirm
+G01,"\bcalpol\b.*6\s*\+",oral_liquid,250mg/5ml,PROPOSED - Calpol 6+ 250 mg/5 ml; confirm
+G02,"\bnurofen\b.*(child|for children).*(3\s*m|3m|3\s*mnth|3\s*months|3m-12|3m to)",oral_liquid,100mg/5ml,PROPOSED - Nurofen for Children 3 months+ 100 mg/5 ml; confirm
+G02,"\bnurofen\b\s+(susp|suspension)\b",oral_liquid,100mg/5ml,PROPOSED - Nurofen suspension 100 mg/5 ml; confirm
+G02,"\bbrufen\b.*(paed|paediatric|pediatric)",oral_liquid,100mg/5ml,PROPOSED - Brufen Paediatric 100 mg/5 ml; confirm
+G20,"\b(humalog|mixtard|actrapid|insulatard|lantus|novorapid|novomix|insulin)\b(?!.*(syringe|needle|pen needle))",injection,100iu/ml,PROPOSED - insulin sold in Kenya is U-100 (100 IU/ml) unless the name says otherwise; confirm
+G21,"\bventolin\b.*(evohaler|inhaler)",inhaler,100mcg,PROPOSED - Ventolin Evohaler/Inhaler 100 mcg per dose; confirm
+G21,"\bventolin\b.*respirator",nebuliser,5mg/ml,PROPOSED - Ventolin Respirator Solution 5 mg/ml; confirm

@@ -1,0 +1,36 @@
+group_id,category,active_ingredient,form,strength,search_terms,synonyms,brands,usable
+G01,Pain,paracetamol,tablet,500mg,paracetamol;panadol;cetamol,acetaminophen;pcetamol,adol;calpol;cipladon;efferalgan;parafast;para-denk;para denk;parabuzz;parol;pharmadol;babymol;curamol;finmol;para nova;hedex,1
+G02,Pain,ibuprofen,tablet,400mg,ibuprofen;brufen;nurofen,ibobrufen,ibufen;ibugesic;ibuleve,1
+G03,Pain,diclofenac,tablet,50mg,diclofenac;voltaren;cataflam,dfenac,diclodenk;dikloron;olfen;monoflam;dynapar,1
+G04,Malaria,artemether-lumefantrine,tablet,20/120mg,coartem;artemether lumefantrine,,,1
+G05,Antibiotics,amoxicillin,capsule,500mg,amoxicillin;amoxil,amoxycillin,,1
+G06,Diabetes,metformin,tablet,500mg,metformin;glucophage,,glucomet,1
+G07,Blood pressure,amlodipine,tablet,5mg,amlodipine;norvasc,,,1
+G08,Stomach,omeprazole,capsule,20mg,omeprazole;losec,,risek,1
+G09,Allergy,loratadine,tablet,10mg,loratadine;clarityne;claritin,claritine;loratidine,,1
+G10,Allergy,cetirizine,tablet,10mg,cetirizine;zyrtec,cetrizine,,1
+G11,Antibiotics,azithromycin,tablet,500mg,azithromycin;zithromax,,,1
+G12,Antibiotics,ciprofloxacin,tablet,500mg,ciprofloxacin;cipro,,,1
+G13,Antibiotics,ceftriaxone,injection,1g,ceftriaxone;rocephin,,,1
+G14,Malaria,artesunate,injection,60mg,artesunate,,,1
+G15,Blood pressure,losartan,tablet,50mg,losartan;cozaar,,,1
+G16,Blood pressure,hydrochlorothiazide,tablet,25mg,hydrochlorothiazide;hctz,,,1
+G17,Blood pressure,atenolol,tablet,50mg,atenolol;tenormin,,,1
+G18,Heart and blood,atorvastatin,tablet,20mg,atorvastatin;lipitor,,,1
+G19,Diabetes,glibenclamide,tablet,5mg,glibenclamide;daonil,glyburide,,1
+G20,Diabetes,insulin,injection,100IU/ml,insulin;actrapid;mixtard,humalog;lantus,humalog;insulatard;lantus;novorapid;novomix;humulin;levemir;tresiba;toujeo,1
+G21,Respiratory,salbutamol,inhaler,100mcg,salbutamol;ventolin,albuterol,,1
+G22,Steroids,prednisolone,tablet,5mg,prednisolone,,predsol,1
+G23,Antibiotics,amoxicillin-clavulanate,tablet,625mg,co-amoxiclav;amoxicillin-clavulanate;augmentin,co-amoxiclav;clavulanic;clavulanate,,1
+G24,Antibiotics,metronidazole,tablet,400mg,metronidazole;flagyl,,,1
+G25,Antifungal and antiviral,fluconazole,capsule,150mg,fluconazole;diflucan,,,1
+G26,Antifungal and antiviral,acyclovir,tablet,400mg,acyclovir;zovirax,aciclovir,,1
+G27,Pain,tramadol,capsule,50mg,tramadol;tramal,,,1
+G28,Blood pressure,furosemide,tablet,40mg,furosemide;lasix,frusemide,,1
+G29,Blood pressure,spironolactone,tablet,25mg,spironolactone;aldactone,,,1
+G30,Heart and blood,warfarin,tablet,5mg,warfarin;coumadin,,,1
+G31,Heart and blood,clopidogrel,tablet,75mg,clopidogrel;plavix,,,1
+G32,Thyroid,levothyroxine,tablet,50mcg,levothyroxine;eltroxin,thyroxine,,1
+G33,Antibiotics,doxycycline,capsule,100mg,doxycycline;vibramycin,,,1
+G34,Blood pressure,nifedipine,tablet,20mg,nifedipine;adalat,,nifedi;nifelat,1
+G35,Anxiety,diazepam,tablet,5mg,diazepam;valium,,,1
