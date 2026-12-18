@@ -60,7 +60,7 @@ The same checks as SQL: `sql/quality_checks.sql` (paste into DB Browser for SQLi
   `G01-LIQ-120MG/5ML`. Form and strength come from the name. When the name has a strength in mg and a count of
   pieces but no form word ("Atenolol 25mg 28s"), the basket's solid form is used (`form_source = basket`).
   A few products whose name never shows the strength but whose strength is fixed (e.g. Panadol Advance = 500 mg)
-  get it from `config/strength_rules.csv` (`strength_source = rule`) – **these rules are PROPOSED: confirm them**.
+  get it from `config/strength_rules.csv` (`strength_source = rule`).
 - **Unit price** = price ÷ pack size, per tablet or capsule, per ml (syrups, drops, insulin) or per g (creams).
   Where the website says the price is per piece, the price itself. No pack size in the name, or a website that does
   not say what the price is for → no unit price (the row is listed in `excluded` with the reason).
